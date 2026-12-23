@@ -4,8 +4,9 @@
 {
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
-    "baseUrl": ".",
-    "ignoreDeprecations": "6.0",
+    // Clear the preset's removed TypeScript 7 option and resolve @site from this project.
+    "baseUrl": null,
+    "paths": { "@site/*": ["./*"] },
     "strict": true
   },
   "exclude": [".docusaurus", "build"]
