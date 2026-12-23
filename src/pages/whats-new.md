@@ -7,6 +7,118 @@ description: New Workflow Docs features and improvements for advocates, clients,
 
 Here are the latest Workflow Docs features and improvements.
 
+## Version 1.6.8 — December 23, 2026
+
+### Usage and e-signature reports
+
+Staff with reporting access can see how many requests their organization sent,
+which templates and enclosures advocates used, and how many requests clients
+completed. The **Usage Activity** report shows email and text delivery separately
+but counts a request sent both ways only once. You can filter the results by
+date and export them to CSV or Excel.
+
+### Optional signing receipts
+
+You can include a short signing receipt with documents you download or save to
+a case. Receipts are off by default. Either way, Workflow Docs keeps the full
+signing record. Authorized staff can download it from **E-Signature Audit**.
+Contact information, IP addresses, and device details stay off shared receipts.
+
+- [Usage and E-Signature Reports](/docs/reports)
+- [Signing records](/docs/multi-party-signature#signing-records)
+
+## Version 1.6.7 — December 4, 2026
+
+### Docassemble update
+
+Workflow Docs updated its development environment to Docassemble 1.10.18.
+This maintenance release did not change the steps for advocates or clients.
+
+## Version 1.6.6 — December 3, 2026
+
+### Collect signatures from the case workspace
+
+Advocates can prepare a PDF or Word document, place signature and initial fields
+for each person, and send individual invitations. Each person can review and
+sign on their own schedule. Advocates can track delivery and completion in the
+workspace and download the signed PDF when everyone has signed.
+
+### Easier upload retries and clearer expired links
+
+Clients can retry an upload without losing their files or notes. If a link has
+expired or closed, the page replaces the old form with instructions in English
+or Spanish and moves keyboard focus to the next action. We also fixed a problem
+that could send advocates repeated emails about the same upload.
+
+- [Request Client Documents](/docs/request-documents)
+
+## Version 1.6.5 — November 23, 2026
+
+### Start a new LegalServer workflow without resetting an earlier one
+
+Administrators can point LegalServer to new launchers for document assembly,
+bankruptcy, and pro bono cases. Each launch starts a separate session, so
+opening another matter in the same browser leaves earlier signing and resume
+links intact.
+
+## Version 1.6.4 — November 19, 2026
+
+### Work with Clio Manage or without a case management system
+
+In addition to LegalServer, organizations can now use Clio Manage or work
+without a connected case management system. Advocates can search for a Clio
+matter or create and edit standalone cases in Workflow Docs.
+
+### Signing previews load in the background
+
+Workflow Docs now prepares the document preview in the background when a
+client opens the signing screen.
+
+## Version 1.6.3 — October 23, 2026
+
+### More time to sign
+
+New signing links now last 14 days by default. Emails and text messages explain
+when the link expires and how to request a replacement. Existing links keep
+their original expiration dates.
+
+## Version 1.6.2 — September 25, 2026
+
+### Replace a template without creating a duplicate
+
+Template Manager now preserves spaces, punctuation, and accents in uploaded
+filenames. Uploading an updated `Fee Agreement.docx` replaces the existing
+template instead of creating a second file named `Fee_Agreement.docx`.
+
+## Version 1.6.1 — September 15, 2026
+
+### Open document requests from LegalServer
+
+Advocates without administrator or developer privileges can now open the
+correct matter’s document portal after signing in through a valid LegalServer
+launch.
+
+## Version 1.6.0 — September 13, 2026
+
+### A shared checklist for each LegalServer matter
+
+Advocates and clients can return to the same matter portal to see which
+documents are still needed. Clients can add a note to each upload. Advocates
+can mark any active request complete, even after asking for a corrected copy.
+
+### Turn phone photos into one PDF
+
+Clients can photograph a document one page at a time, rotate or reorder the
+pages, and combine them into a single PDF before submitting it.
+
+- [Upload a multi-page document with a phone](/docs/request-documents#upload-a-multi-page-document-with-a-phone)
+
+### Language choices during in-person signing
+
+Workflow Docs keeps the signer’s chosen language throughout in-person signing
+and returns to the advocate’s language afterward. The review and signing screen
+is now available in Spanish.
+
 ## Version 1.5.7 — September 7, 2026
 
 ### Faster setup for fillable PDFs
