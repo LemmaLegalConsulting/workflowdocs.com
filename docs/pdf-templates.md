@@ -294,7 +294,7 @@ fields:
     request: true
 ```
 
-During fulfillment, Workflow Docs uses the existing question for `clients[0].signature`.
+During fulfillment, Workflow Docs uses the existing question for `clients[0].signature`. In this example, `ClientSignature` can be a native PDF signature field or a text field mapped to the signature variable. Workflow Docs places the drawn signature in the field on the generated copy without changing the original PDF.
 
 ### Generate a request question
 

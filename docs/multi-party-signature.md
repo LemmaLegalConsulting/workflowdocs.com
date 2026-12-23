@@ -110,6 +110,17 @@ Photo of damaged property:
 
 Each upload captures both a **title** and a **file**, so the requestee can name what they're sending. The titles become part of the filename when delivered to LegalServer.
 
+## Signing records
+
+Before sending, check **Attach a signing record to the completed document** if you want signers to receive a receipt. The box is **off by default**. In Assemble Documents, you may see it even if a later answer determines whether a signature is needed.
+
+- **Assemble Documents:** If anyone signs, Workflow Docs includes a separate **WorkflowDocs Signing Record** PDF in your download bundle and any case upload. Each requestee's copy covers only the documents they can see and the people who signed those documents.
+- **Client workspace:** Choose the setting before **Send invitations**. You can't change it afterward. Once everyone signs, Workflow Docs appends the receipt to the signed PDF for signer downloads, advocate downloads, and case uploads.
+
+The receipt lists document titles, available file fingerprints (hashes), signer names, identity confirmation status, signing times, and consent. It excludes delivery and contact details, IP addresses, device and server information, and session IDs.
+
+Leaving the box unchecked does **not** turn off evidence collection. Authorized users can review the [private audit trail](/docs/reports#e-signature-audit) separately.
+
 ## The Waiting Screen
 
 While the advocate is waiting for signatures, the system shows a "Please wait" screen that lists every still-pending requestee along with their chosen delivery method. If the advocate used "Show URL", the URL appears here with a copy button so the advocate can share it manually.

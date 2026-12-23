@@ -58,6 +58,7 @@ To request the `manage_templates` privilege or other administrative permissions 
 - [**Admin Dashboard**](https://app.workflowdocs.com/wfd/admin)
 - [**Template Editor**](https://app.workflowdocs.com/wfd/docx-labeler)
 - [**Template Manager**](https://app.workflowdocs.com/wfd/template-manager)
+- [**Reports**](https://app.workflowdocs.com/wfd/reports) — [review usage and audit electronic signatures](/docs/reports) for organizations you can manage.
 
 ## Template Manager Privilege
 

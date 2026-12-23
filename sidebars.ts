@@ -48,6 +48,7 @@ const sidebars: SidebarsConfig = {
     'full-variable-list',
     'legalserver-data-reference',
     'admin-guide',
+    'reports',
     'faq',
   ],
 };
