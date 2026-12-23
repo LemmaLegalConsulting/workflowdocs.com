@@ -282,14 +282,23 @@ Administrators can:
 
 For a LegalServer-launched questionnaire, the advocate chooses an AI background preset for generating suggested questions: none, basic case information, case information and parties, case information and parties and notes, or everything. The default preset can be changed with `questionnaire default ai field set`.
 
-Configure custom fields under `workflowdocs.legalserver.custom fields`:
+#### LegalServer custom fields
+
+In the docassemble server configuration, set `workflowdocs.clients.<site>.legalserver.custom fields` using the exact LegalServer site key and field database names. A live site and its demo site are separate keys. Requesting an unknown field can cause LegalServer to reject the entire matter request.
 
 ```yaml
 workflowdocs:
-  legalserver:
-    custom fields:
-      - problem_statement_130
+  clients:
+    legalaid:
+      legalserver:
+        custom fields:
+          - problem_statement_130
+    legalaid-demo:
+      legalserver:
+        custom fields: []
 ```
+
+A site list **replaces** the default list. Include any shared fields you still need. Use `[]` to request no custom fields. Sites without this setting continue to use `workflowdocs.legalserver.custom fields` if configured. Portal requests also retain their legacy fallback to top-level `legalserver.custom fields` when neither setting exists.
 
 These fields are also available to other LegalServer data consumers. The questionnaire sends only the fields in the selected preset for advocate-facing suggestion generation; they are not sent to the client.
 
