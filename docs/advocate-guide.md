@@ -37,6 +37,12 @@ For documents that need **signatures from more than one person** — clients, wi
 - **Document Collection**: Share secure upload links. Once uploaded, documents appear automatically in the case folder.
   ![Documents in LegalServer](/img/screenshots/generated_documents_appear_in_case_documents_tab.png)
 
+### Signing from the client workspace
+
+For a one-off signature request, open **Client workspace** from the document-request portal. Choose **Prepare a document**, upload a PDF or DOCX, and place signature and initials boxes for each signer. Save the draft, then choose how each person will sign.
+
+Before selecting **Send invitations**, decide whether to include a [signing record](/docs/multi-party-signature#signing-records). After someone signs, expand **Audit trail** on the request to [review the signature evidence](/docs/reports#e-signature-audit).
+
 ## AI-Powered Questionnaires
 
 Use AI to draft follow-up questions for clients to fill gaps in intake. See the [Send Client a Questionnaire](/docs/send-questionnaire) guide.

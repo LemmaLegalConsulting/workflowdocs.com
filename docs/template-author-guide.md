@@ -58,7 +58,9 @@ You can create and manage templates using our web-based tools:
 - [**Template Manager**](https://app.workflowdocs.com/wfd/template-manager): Upload, delete, and organize your templates.
 - [**Template Editor (Docx Labeler)**](https://app.workflowdocs.com/wfd/docx-labeler): A visual tool to help you find and insert variables into your Word documents.
 
-The **Manage templates** shortcut is shown to users with the Docassemble `manage_templates`, `admin`, or `developer` privilege. The **Template builder** shortcut can be hidden for an organization with the `show docx labeler link: false` setting. Hiding a shortcut does not change the tool's own authentication or privilege checks.
+When updating a template, **keep the same filename** so its [usage history](/docs/reports#templates-and-enclosures) stays together.
+
+Use **Switch client** to change organizations in Template Manager. The portal, Template Manager, and **Reports** links appear only where you have access. The **Template builder** shortcut can be hidden for an organization with the `show docx labeler link: false` setting. Hiding a shortcut does not change the tool's own authentication or privilege checks.
 
 _Note: If your organization has a dedicated Workflow Docs server, replace `app.workflowdocs.com` with your specific server URL._
 
