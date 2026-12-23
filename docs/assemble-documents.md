@@ -123,6 +123,8 @@ After all variables are confirmed, click **Next**.
 - **For Electronic mode**: Automatic signing-link delivery depends on each requestee's selected email/SMS method; **Show URL** links are shared manually and **Sign in person** requests stay in the advocate's session. After all requests are complete, participants other than the last completer may receive an email containing a secure download link when they have an email address. The last completer continues to the final download screen.
 - **For Print mode**: The printable documents are generated immediately. Print them and collect any required signatures on paper.
 
+For electronic signatures, decide **before sending** whether to check **Attach a signing record to the completed document**. It's off by default. If someone signs, the optional [signing record](/docs/multi-party-signature#signing-records) goes into both the download bundle and any case upload.
+
 ### Uploading to LegalServer
 
 For both modes, when the LegalServer upload toggle is on and usable LegalServer launch data is available, the generated documents and relevant requested uploads are bundled into a ZIP and uploaded to the LegalServer case file as a documents-tab entry. The LegalServer upload PDF setting controls the format of generated documents inside that ZIP; requestee uploads retain their original format.
